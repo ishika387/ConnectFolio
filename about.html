@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>About Us · ConnectFolio</title>
+  <link rel="icon" href="assets/images/logo.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body data-page="about" data-nav="about" data-title="About Us" data-protected>
+  <div class="app">
+    <aside class="sidebar" id="sidebar" aria-label="Sidebar"></aside>
+    <div class="main">
+      <header class="topbar" id="topbar"></header>
+      <main class="content">
+        <section class="card about-hero">
+          <h2>About ConnectFolio</h2>
+          <p>ConnectFolio is a personal portfolio and social networking mini project. It lets students and early-career professionals present their work, share their skills and build a small network of friends, all inside the browser with plain HTML, CSS and JavaScript.</p>
+        </section>
+
+        <div class="grid-2 eq">
+          <section class="card"><h3>Our mission</h3><p class="muted" style="margin-top:8px">Make it simple for anyone to show what they can do. A clear profile, a few strong projects and the right connections should be enough to get noticed.</p></section>
+          <section class="card"><h3>Built with</h3><p class="muted" style="margin-top:8px">HTML5 for structure, CSS3 for the responsive layout, and vanilla JavaScript for the logic. Data is saved with LocalStorage and the login session with SessionStorage. No frameworks or servers are used.</p></section>
+        </div>
+
+        <h3 class="section-title">What you can do</h3>
+        <div class="feature-grid">
+          <article class="card feature"><span class="stat-ic ic-purple" data-icon="shield" data-size="22"></span><h3>Secure demo login</h3><p>Create an account, log in with validation, and end your session safely with Logout.</p></article>
+          <article class="card feature"><span class="stat-ic ic-blue" data-icon="user" data-size="22"></span><h3>Personal profile</h3><p>Add a photo, education, skills and a short bio, then edit and save any time.</p></article>
+          <article class="card feature"><span class="stat-ic ic-indigo" data-icon="folder" data-size="22"></span><h3>Project showcase</h3><p>Upload PDFs, images and documents with a title and description. View, download or delete them.</p></article>
+          <article class="card feature"><span class="stat-ic ic-violet" data-icon="search" data-size="22"></span><h3>Find friends</h3><p>Search registered users by name, skill or college and send friend requests.</p></article>
+          <article class="card feature"><span class="stat-ic ic-purple" data-icon="userplus" data-size="22"></span><h3>Friend requests</h3><p>Accept or reject received requests, and cancel the ones you sent. Duplicates are blocked.</p></article>
+          <article class="card feature"><span class="stat-ic ic-blue" data-icon="bell" data-size="22"></span><h3>Notifications</h3><p>Get alerts for new friend requests and when someone accepts yours.</p></article>
+        </div>
+
+        <h3 class="section-title">Try the demo</h3>
+        <section class="card">
+          <ol class="steps">
+            <li><span>Log in with the demo account, or create your own.</span></li>
+            <li><span>Complete your profile and upload a project.</span></li>
+            <li><span>Accept the requests waiting for you and send a few of your own.</span></li>
+            <li><span>Log in as another demo user in a private window to see your request arrive.</span></li>
+          </ol>
+          <div class="demo-box"><strong>Demo accounts</strong> use the password <code>Demo@123</code>, for example <code>demo@connectfolio.com</code> or <code>priya@connectfolio.com</code>.</div>
+          <div style="margin-top:16px"><button type="button" class="btn btn-outline" id="reset-demo"><span data-icon="refresh" data-size="18"></span>Reset demo data</button></div>
+        </section>
+      </main>
+    </div>
+  </div>
+  <script src="js/main.js"></script>
+  <script src="js/auth.js"></script>
+</body>
+</html>

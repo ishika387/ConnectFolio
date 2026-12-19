@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Friends · ConnectFolio</title>
+  <link rel="icon" href="assets/images/logo.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body data-page="friends" data-nav="find" data-title="Friends" data-protected>
+  <div class="app">
+    <aside class="sidebar" id="sidebar" aria-label="Sidebar"></aside>
+    <div class="main">
+      <header class="topbar" id="topbar"></header>
+      <main class="content">
+        <div class="page-head"><div><h2>Friends</h2><p>Find people, manage your connections and answer requests.</p></div></div>
+        <div class="tabs" id="friend-tabs" role="tablist" aria-label="Friends sections"></div>
+
+        <section id="panel-find" role="tabpanel">
+          <div class="toolbar">
+            <div class="search"><span data-icon="search" data-size="18"></span>
+              <input type="search" id="user-search" placeholder="Search by name, skill, college or email" aria-label="Search registered users" autocomplete="off"></div>
+            <p class="muted" id="find-count"></p>
+          </div>
+          <div class="people-grid" id="find-results"></div>
+        </section>
+
+        <section id="panel-friends" role="tabpanel" hidden>
+          <div class="people-grid" id="friends-list"></div>
+        </section>
+
+        <section id="panel-requests" role="tabpanel" hidden>
+          <div class="grid-2 eq">
+            <div class="card"><div class="card-head"><h3>Received requests</h3><span class="count" id="received-count">0</span></div><ul class="rows" id="received-list"></ul></div>
+            <div class="card"><div class="card-head"><h3>Sent requests</h3><span class="count" id="sent-count">0</span></div><ul class="rows" id="sent-list"></ul></div>
+          </div>
+        </section>
+      </main>
+    </div>
+  </div>
+  <script src="js/main.js"></script>
+  <script src="js/auth.js"></script>
+  <script src="js/friends.js"></script>
+</body>
+</html>

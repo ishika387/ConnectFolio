@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>My Projects · ConnectFolio</title>
+  <link rel="icon" href="assets/images/logo.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body data-page="projects" data-nav="projects" data-title="My Projects" data-protected>
+  <div class="app">
+    <aside class="sidebar" id="sidebar" aria-label="Sidebar"></aside>
+    <div class="main">
+      <header class="topbar" id="topbar"></header>
+      <main class="content">
+        <div class="page-head"><div><h2>My Projects</h2><p>Upload PDFs, images and documents to build your portfolio.</p></div></div>
+        <div class="projects-layout">
+          <form class="card" id="project-form" novalidate>
+            <div class="card-head"><h3>Upload a project</h3></div>
+            <div class="field"><label for="title">Project title</label>
+              <input type="text" id="title" maxlength="80" placeholder="e.g. Personal website redesign"><p class="error-text" id="title-error"></p></div>
+            <div class="field"><label for="description">Description</label>
+              <textarea id="description" maxlength="500" placeholder="What is it, and what did you do?"></textarea>
+              <div class="counter" id="desc-count">0 / 500</div><p class="error-text" id="description-error"></p></div>
+            <div class="field"><label for="file">File</label>
+              <label class="dropzone" id="dropzone" for="file">
+                <span data-icon="upload" data-size="26"></span>
+                <span><strong>Choose a file</strong> or drag it here</span>
+                <small>PDF, images, Word, Excel, PowerPoint, TXT, CSV · max 2 MB</small>
+                <input type="file" id="file" accept=".pdf,.png,.jpg,.jpeg,.gif,.webp,.doc,.docx,.xls,.xlsx,.ppt,.pptx,.txt,.csv">
+              </label>
+              <div class="file-chosen" id="file-chosen" hidden></div>
+              <p class="error-text" id="file-error"></p></div>
+            <div class="form-actions"><button type="button" class="btn btn-outline" id="clear-form">Clear</button><button type="submit" class="btn btn-primary">Upload project</button></div>
+          </form>
+
+          <section>
+            <div class="toolbar">
+              <div class="search"><span data-icon="search" data-size="18"></span>
+                <input type="search" id="project-search" placeholder="Search your projects" aria-label="Search your projects" autocomplete="off"></div>
+              <p class="muted"><span id="project-count">0</span> uploaded</p>
+            </div>
+            <div class="project-list" id="project-list"></div>
+          </section>
+        </div>
+      </main>
+    </div>
+  </div>
+  <script src="js/main.js"></script>
+  <script src="js/auth.js"></script>
+  <script src="js/upload.js"></script>
+</body>
+</html>

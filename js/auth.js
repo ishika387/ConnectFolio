@@ -126,8 +126,8 @@ CF.pages.login = function () {
 
   // Fill in the demo account
   document.getElementById('fill-demo').addEventListener('click', function () {
-    email.value = 'demo@connectfolio.com';
-    password.value = 'Demo@123';
+    email.value = 'ishika@connectfolio.com';
+    password.value = 'Ishika@123';
     CF.clearErrors(form);
     password.focus();
   });

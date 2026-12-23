@@ -98,34 +98,34 @@ CF.updateUser = function (id, patch) {
 CF.seed = function () {
   if (localStorage.getItem(CF.KEYS.seeded)) return;
   const DAY = 864e5, HOUR = 36e5, now = Date.now();
-  const pw = CF.hash('Demo@123');
+  const pw = CF.hash('Ishika@123');
   const mk = function (id, name, email, education, skills, bio, days) {
     return { id: id, name: name, email: email, password: pw, education: education, skills: skills, bio: bio, avatar: '', joined: now - days * DAY };
   };
 
   CF.write(CF.KEYS.users, [
-    mk('u_demo', 'Alex Morgan', 'demo@connectfolio.com', 'B.Tech in Computer Science, Riverdale Institute',
+    mk('u_ishika', 'Ishika Borasi', 'ishika@connectfolio.com', 'B.Tech in Computer Science, Riverdale Institute',
       ['HTML', 'CSS', 'JavaScript', 'UI Design'],
       'Front-end learner who enjoys turning ideas into clean, responsive interfaces. Currently building my first portfolio.', 30),
     mk('u_aarav', 'Aarav Sharma', 'aarav@connectfolio.com', 'B.Sc. Information Technology, Westbrook University',
       ['Python', 'Data Analysis', 'SQL'], 'Data enthusiast exploring dashboards and storytelling with numbers.', 28),
     mk('u_priya', 'Priya Patel', 'priya@connectfolio.com', 'M.Des. Interaction Design, Lakeshore College',
       ['Figma', 'UX Research', 'Prototyping', 'CSS'], 'Designing calm, accessible products. Coffee and wireframes.', 25),
-    mk('u_liam', 'Liam Chen', 'liam@connectfolio.com', 'B.Eng. Software Engineering, Northgate University',
+    mk('u_jiya', 'Jiya Kumawat', 'jiya@connectfolio.com', 'B.Eng. Software Engineering, Northgate University',
       ['JavaScript', 'Node.js', 'React', 'Git'], 'Full-stack tinkerer. I like clean APIs and open-source weekends.', 22),
     mk('u_sofia', 'Sofia Martinez', 'sofia@connectfolio.com', 'BBA Digital Marketing, Harbor Business School',
       ['SEO', 'Content Strategy', 'Analytics'], 'Helping small brands tell their story online.', 20),
-    mk('u_noah', 'Noah Williams', 'noah@connectfolio.com', 'B.Sc. Cybersecurity, Ashford Tech',
+    mk('u_khushih', 'Khushi Chouhan', 'khushi@connectfolio.com', 'B.Sc. Cybersecurity, Ashford Tech',
       ['Networking', 'Linux', 'Ethical Hacking'], 'Learning how systems break so I can help keep them safe.', 18),
     mk('u_ananya', 'Ananya Iyer', 'ananya@connectfolio.com', 'B.Tech Artificial Intelligence, Meridian Institute',
       ['Machine Learning', 'Python', 'JavaScript'], 'Curious about practical AI and building small useful tools.', 15),
-    mk('u_marcus', 'Marcus Johnson', 'marcus@connectfolio.com', 'Diploma in Graphic Design, Oakfield Arts College',
+    mk('u_disha', 'Disha Chouksey', 'disha@connectfolio.com', 'Diploma in Graphic Design, Oakfield Arts College',
       ['Illustration', 'Branding', 'Photoshop', 'CSS'], 'Illustrator who also loves polishing front-end details.', 10)
   ]);
 
   CF.write(CF.KEYS.requests, [
     { id: 'r1', from: 'u_priya', to: 'u_demo', status: 'pending', createdAt: now - 2 * HOUR },
-    { id: 'r2', from: 'u_liam', to: 'u_demo', status: 'pending', createdAt: now - 26 * HOUR },
+    { id: 'r2', from: 'u_jiya', to: 'u_demo', status: 'pending', createdAt: now - 26 * HOUR },
     { id: 'r3', from: 'u_demo', to: 'u_sofia', status: 'pending', createdAt: now - 3 * HOUR },
     { id: 'r4', from: 'u_demo', to: 'u_aarav', status: 'accepted', createdAt: now - 6 * DAY },
     { id: 'r5', from: 'u_ananya', to: 'u_aarav', status: 'accepted', createdAt: now - 4 * DAY }
@@ -133,7 +133,7 @@ CF.seed = function () {
 
   CF.write(CF.KEYS.notifications, [
     { id: 'n1', userId: 'u_demo', type: 'request', fromId: 'u_priya', read: false, createdAt: now - 2 * HOUR },
-    { id: 'n2', userId: 'u_demo', type: 'request', fromId: 'u_liam', read: false, createdAt: now - 26 * HOUR },
+    { id: 'n2', userId: 'u_demo', type: 'request', fromId: 'u_jiya', read: false, createdAt: now - 26 * HOUR },
     { id: 'n3', userId: 'u_demo', type: 'accepted', fromId: 'u_aarav', read: true, createdAt: now - 5 * DAY }
   ]);
 
